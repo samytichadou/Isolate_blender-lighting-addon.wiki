@@ -4,7 +4,7 @@ It is located in the down-header of the 3d viewport.
 
 Install it through the User Preferences like any other add-on
 
-**Features : **
+**Features :**
 
 - Isolation of Mesh Lights and Lamps : select one or several lamps or meshlights, and click on the isolation button to hide any other light source in the scene, including the world. You can chose to only hide their renderability or renderability and visibility
 
