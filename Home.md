@@ -12,4 +12,4 @@ Install it through the User Preferences like any other add-on
 
 [Here's a walkthrough/presentation video of the add-on](https://youtu.be/Vo29z8mqcpU)
 
-[Click here to support me on Gumroad](Gumroad : https://gumroad.com/l/ERON#)
+[Click here to support me on Gumroad](https://gumroad.com/l/ERON#)
